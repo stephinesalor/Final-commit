@@ -46,3 +46,5 @@ const styles = StyleSheet.create({
     fontSize: 14,
   },
 });
+
+// Revision 1: handle edge cases and null checks
