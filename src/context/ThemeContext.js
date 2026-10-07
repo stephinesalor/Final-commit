@@ -44,5 +44,3 @@ export function useTheme() {
   }
   return ctx;
 }
-
-// Revision note: refine component props and styles
