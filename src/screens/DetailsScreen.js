@@ -25,3 +25,5 @@ const styles = StyleSheet.create({
   title: { fontSize: 22, fontWeight: '700', color: '#0F172A', marginBottom: 8 },
   body: { fontSize: 15, color: '#475569', lineHeight: 22 },
 });
+
+// Revision 1: update layout spacing and typography
