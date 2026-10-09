@@ -45,4 +45,4 @@ export function useTheme() {
   return ctx;
 }
 
-// Revision note: update layout spacing and typography
+// Revision note: refine component props and styles
