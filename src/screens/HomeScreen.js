@@ -68,3 +68,5 @@ const styles = StyleSheet.create({
   container: { flex: 1, paddingHorizontal: 16 },
   emptyList: { flexGrow: 1 },
 });
+
+// Revision note: add defensive fallback values
