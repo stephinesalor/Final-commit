@@ -65,3 +65,5 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
 });
+
+// Revision 1: refine component props and styles
