@@ -14,4 +14,4 @@ export function useDebounce(value, delay = 400) {
   return debouncedValue;
 }
 
-// Revision 2: optimize render performance
+// Revision 3: improve readability and formatting
