@@ -26,4 +26,4 @@ const styles = StyleSheet.create({
   body: { fontSize: 15, color: '#475569', lineHeight: 22 },
 });
 
-// Revision 2: refine component props and styles
+// Revision 3: improve readability and formatting
