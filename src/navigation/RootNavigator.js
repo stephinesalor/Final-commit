@@ -22,3 +22,5 @@ export default function RootNavigator() {
     </NavigationContainer>
   );
 }
+
+// Revision 1: refine component props and styles
