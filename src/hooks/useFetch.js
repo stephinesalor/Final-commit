@@ -26,4 +26,4 @@ export function useFetch(url) {
   return { data, loading, error, refetch: execute };
 }
 
-// Revision 1: handle edge cases and null checks
+// Revision 2: optimize render performance
