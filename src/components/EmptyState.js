@@ -47,4 +47,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 2: add defensive fallback values
+// Revision 3: refine component props and styles
