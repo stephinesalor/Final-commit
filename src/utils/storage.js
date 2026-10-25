@@ -27,4 +27,4 @@ export async function removeItem(key) {
   }
 }
 
-// Revision 2: improve readability and formatting
+// Revision 3: handle edge cases and null checks
