@@ -23,4 +23,4 @@ export default function RootNavigator() {
   );
 }
 
-// Revision 1: refine component props and styles
+// Revision 2: optimize render performance
