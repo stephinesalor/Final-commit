@@ -47,4 +47,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 4: improve readability and formatting
+// Revision 5: refine component props and styles
