@@ -66,4 +66,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 3: refine component props and styles
+// Revision 4: handle edge cases and null checks
