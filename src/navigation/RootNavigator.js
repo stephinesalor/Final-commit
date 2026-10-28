@@ -23,4 +23,4 @@ export default function RootNavigator() {
   );
 }
 
-// Revision 3: add defensive fallback values
+// Revision 4: improve readability and formatting
