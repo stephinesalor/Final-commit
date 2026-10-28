@@ -14,4 +14,4 @@ export function useDebounce(value, delay = 400) {
   return debouncedValue;
 }
 
-// Revision 4: improve readability and formatting
+// Revision 5: refine component props and styles
