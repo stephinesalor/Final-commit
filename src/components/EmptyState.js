@@ -47,4 +47,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 5: refine component props and styles
+// Revision 6: optimize render performance
