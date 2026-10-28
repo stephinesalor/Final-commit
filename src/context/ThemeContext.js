@@ -45,4 +45,4 @@ export function useTheme() {
   return ctx;
 }
 
-// Revision 3: optimize render performance
+// Revision 4: refine component props and styles
