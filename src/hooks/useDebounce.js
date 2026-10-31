@@ -14,4 +14,4 @@ export function useDebounce(value, delay = 400) {
   return debouncedValue;
 }
 
-// Revision 5: refine component props and styles
+// Revision 6: handle edge cases and null checks
