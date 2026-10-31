@@ -26,4 +26,4 @@ const styles = StyleSheet.create({
   body: { fontSize: 15, color: '#475569', lineHeight: 22 },
 });
 
-// Revision 5: update layout spacing and typography
+// Revision 6: update layout spacing and typography
