@@ -47,4 +47,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 6: optimize render performance
+// Revision 7: handle edge cases and null checks
