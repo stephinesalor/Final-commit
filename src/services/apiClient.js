@@ -23,3 +23,5 @@ export async function apiRequest(url, options = {}) {
     clearTimeout(timeoutId);
   }
 }
+
+// Revision 1: update layout spacing and typography
