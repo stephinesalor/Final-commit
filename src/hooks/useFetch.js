@@ -26,4 +26,4 @@ export function useFetch(url) {
   return { data, loading, error, refetch: execute };
 }
 
-// Revision 3: optimize render performance
+// Revision 4: improve readability and formatting
