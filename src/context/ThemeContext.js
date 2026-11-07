@@ -45,4 +45,4 @@ export function useTheme() {
   return ctx;
 }
 
-// Revision 7: handle edge cases and null checks
+// Revision 8: improve readability and formatting
