@@ -24,4 +24,4 @@ export async function apiRequest(url, options = {}) {
   }
 }
 
-// Revision 1: update layout spacing and typography
+// Revision 2: improve readability and formatting
