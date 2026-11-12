@@ -27,4 +27,4 @@ export async function removeItem(key) {
   }
 }
 
-// Revision 3: handle edge cases and null checks
+// Revision 4: add defensive fallback values
