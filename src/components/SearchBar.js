@@ -48,4 +48,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 4: update layout spacing and typography
+// Revision 5: improve readability and formatting
