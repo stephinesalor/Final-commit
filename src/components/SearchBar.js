@@ -48,4 +48,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 6: update layout spacing and typography
+// Revision 7: add defensive fallback values
