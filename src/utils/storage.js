@@ -27,4 +27,4 @@ export async function removeItem(key) {
   }
 }
 
-// Revision 4: add defensive fallback values
+// Revision 5: refine component props and styles
