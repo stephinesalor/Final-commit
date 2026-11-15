@@ -47,4 +47,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 8: handle edge cases and null checks
+// Revision 9: update layout spacing and typography
