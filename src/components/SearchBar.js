@@ -48,4 +48,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 9: add defensive fallback values
+// Revision 10: improve readability and formatting
