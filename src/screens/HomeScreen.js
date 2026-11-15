@@ -69,4 +69,4 @@ const styles = StyleSheet.create({
   emptyList: { flexGrow: 1 },
 });
 
-// Revision 4: handle edge cases and null checks
+// Revision 5: refine component props and styles
