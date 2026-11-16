@@ -69,4 +69,4 @@ const styles = StyleSheet.create({
   emptyList: { flexGrow: 1 },
 });
 
-// Revision 5: refine component props and styles
+// Revision 6: add defensive fallback values
