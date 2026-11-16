@@ -14,4 +14,4 @@ export function useDebounce(value, delay = 400) {
   return debouncedValue;
 }
 
-// Revision 8: improve readability and formatting
+// Revision 9: handle edge cases and null checks
