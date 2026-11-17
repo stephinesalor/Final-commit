@@ -66,4 +66,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 9: handle edge cases and null checks
+// Revision 10: improve readability and formatting
