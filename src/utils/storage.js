@@ -27,4 +27,4 @@ export async function removeItem(key) {
   }
 }
 
-// Revision 5: refine component props and styles
+// Revision 6: update layout spacing and typography
