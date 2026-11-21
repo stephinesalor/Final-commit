@@ -27,4 +27,4 @@ export async function removeItem(key) {
   }
 }
 
-// Revision 6: update layout spacing and typography
+// Revision 7: handle edge cases and null checks
