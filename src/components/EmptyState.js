@@ -47,4 +47,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 10: handle edge cases and null checks
+// Revision 11: add defensive fallback values
