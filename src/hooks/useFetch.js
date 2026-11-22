@@ -26,4 +26,4 @@ export function useFetch(url) {
   return { data, loading, error, refetch: execute };
 }
 
-// Revision 7: update layout spacing and typography
+// Revision 8: refine component props and styles
