@@ -47,4 +47,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 11: add defensive fallback values
+// Revision 12: improve readability and formatting
