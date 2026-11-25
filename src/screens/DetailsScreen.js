@@ -26,4 +26,4 @@ const styles = StyleSheet.create({
   body: { fontSize: 15, color: '#475569', lineHeight: 22 },
 });
 
-// Revision 9: improve readability and formatting
+// Revision 10: handle edge cases and null checks
