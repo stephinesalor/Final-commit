@@ -47,4 +47,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 12: improve readability and formatting
+// Revision 13: update layout spacing and typography
