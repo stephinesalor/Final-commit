@@ -27,4 +27,4 @@ export async function removeItem(key) {
   }
 }
 
-// Revision 8: refine component props and styles
+// Revision 9: handle edge cases and null checks
