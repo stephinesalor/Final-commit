@@ -69,4 +69,4 @@ const styles = StyleSheet.create({
   emptyList: { flexGrow: 1 },
 });
 
-// Revision 8: refine component props and styles
+// Revision 9: update layout spacing and typography
