@@ -66,4 +66,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 12: update layout spacing and typography
+// Revision 13: handle edge cases and null checks
