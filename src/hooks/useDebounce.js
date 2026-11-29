@@ -14,4 +14,4 @@ export function useDebounce(value, delay = 400) {
   return debouncedValue;
 }
 
-// Revision 11: improve readability and formatting
+// Revision 12: update layout spacing and typography
