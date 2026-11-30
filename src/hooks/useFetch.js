@@ -26,4 +26,4 @@ export function useFetch(url) {
   return { data, loading, error, refetch: execute };
 }
 
-// Revision 8: refine component props and styles
+// Revision 9: handle edge cases and null checks
