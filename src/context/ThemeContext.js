@@ -45,4 +45,4 @@ export function useTheme() {
   return ctx;
 }
 
-// Revision 15: optimize render performance
+// Revision 16: improve readability and formatting
