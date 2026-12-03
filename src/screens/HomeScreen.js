@@ -69,4 +69,4 @@ const styles = StyleSheet.create({
   emptyList: { flexGrow: 1 },
 });
 
-// Revision 10: update layout spacing and typography
+// Revision 11: handle edge cases and null checks
