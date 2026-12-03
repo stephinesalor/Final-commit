@@ -45,4 +45,4 @@ export function useTheme() {
   return ctx;
 }
 
-// Revision 16: improve readability and formatting
+// Revision 17: add defensive fallback values
