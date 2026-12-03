@@ -69,4 +69,4 @@ const styles = StyleSheet.create({
   emptyList: { flexGrow: 1 },
 });
 
-// Revision 9: update layout spacing and typography
+// Revision 10: update layout spacing and typography
