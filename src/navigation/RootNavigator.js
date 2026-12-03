@@ -23,4 +23,4 @@ export default function RootNavigator() {
   );
 }
 
-// Revision 6: improve readability and formatting
+// Revision 7: improve readability and formatting
