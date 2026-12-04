@@ -47,4 +47,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 17: update layout spacing and typography
+// Revision 18: update layout spacing and typography
