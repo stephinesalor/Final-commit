@@ -27,4 +27,4 @@ export async function removeItem(key) {
   }
 }
 
-// Revision 12: update layout spacing and typography
+// Revision 13: improve readability and formatting
