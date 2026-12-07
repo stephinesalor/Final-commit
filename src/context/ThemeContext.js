@@ -45,4 +45,4 @@ export function useTheme() {
   return ctx;
 }
 
-// Revision 18: handle edge cases and null checks
+// Revision 19: add defensive fallback values
