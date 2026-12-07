@@ -24,4 +24,4 @@ export async function apiRequest(url, options = {}) {
   }
 }
 
-// Revision 5: refine component props and styles
+// Revision 6: refine component props and styles
