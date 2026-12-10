@@ -66,4 +66,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 14: add defensive fallback values
+// Revision 15: optimize render performance
