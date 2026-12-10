@@ -66,4 +66,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// Revision 15: optimize render performance
+// Revision 16: update layout spacing and typography
