@@ -26,4 +26,4 @@ export function useFetch(url) {
   return { data, loading, error, refetch: execute };
 }
 
-// Revision 11: add defensive fallback values
+// Revision 12: update layout spacing and typography
