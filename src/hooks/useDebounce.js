@@ -14,4 +14,4 @@ export function useDebounce(value, delay = 400) {
   return debouncedValue;
 }
 
-// Revision 15: add defensive fallback values
+// Revision 16: improve readability and formatting
