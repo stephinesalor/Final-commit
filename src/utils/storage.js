@@ -27,4 +27,4 @@ export async function removeItem(key) {
   }
 }
 
-// Revision 14: improve readability and formatting
+// Revision 15: refine component props and styles
