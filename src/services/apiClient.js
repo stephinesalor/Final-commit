@@ -24,4 +24,4 @@ export async function apiRequest(url, options = {}) {
   }
 }
 
-// Revision 6: refine component props and styles
+// Revision 7: update layout spacing and typography
