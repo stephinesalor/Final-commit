@@ -24,4 +24,4 @@ export async function apiRequest(url, options = {}) {
   }
 }
 
-// Revision 7: update layout spacing and typography
+// Revision 8: handle edge cases and null checks
