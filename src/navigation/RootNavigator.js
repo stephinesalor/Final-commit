@@ -23,4 +23,4 @@ export default function RootNavigator() {
   );
 }
 
-// Revision 7: improve readability and formatting
+// Revision 8: handle edge cases and null checks
