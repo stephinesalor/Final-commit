@@ -45,4 +45,4 @@ export function useTheme() {
   return ctx;
 }
 
-// Revision 20: handle edge cases and null checks
+// Revision 21: refine component props and styles
